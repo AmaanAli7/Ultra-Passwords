@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+
+body {
+  /* margin: 0; */
+  background-color: rgb(54, 52, 52);
+  color:white
+}
+
+
+
+
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+
